@@ -279,7 +279,7 @@ All measures live in the `_measures` table. The measure names below are the ones
 ### 📄 Page 1 — Workforce Overview
 
 <div align="center">
-<img src="Screenshots/screenshot-1.png" alt="Page 1: Workforce Overview" width="900">
+<img src="Screenshots/Screenshot-1.png" alt="Page 1: Workforce Overview" width="900">
 <br><sub><i>Headcount KPIs, department and city distribution, gender mix, hiring trend and department table</i></sub>
 </div>
 
@@ -297,7 +297,7 @@ All measures live in the `_measures` table. The measure names below are the ones
 ### 📄 Page 2 — Attrition & Retention
 
 <div align="center">
-<img src="Screenshots/screenshot-2.png" alt="Page 2: Attrition and Retention" width="900">
+<img src="Screenshots/Screenshot-2.png" alt="Page 2: Attrition and Retention" width="900">
 <br><sub><i>Attrition KPIs, department, experience-band and reason breakdowns, gender split, treemap, map and detail table</i></sub>
 </div>
 
@@ -315,7 +315,7 @@ All measures live in the `_measures` table. The measure names below are the ones
 ### 📄 Page 3 — Compensation Analytics
 
 <div align="center">
-<img src="Screenshots/screenshot-3.png" alt="Page 3: Compensation Analytics" width="900">
+<img src="Screenshots/Screenshot-3.png" alt="Page 3: Compensation Analytics" width="900">
 <br><sub><i>Payroll KPIs, salary bands, pay by department / level / city, salary vs experience and a compensation matrix</i></sub>
 </div>
 
@@ -334,7 +334,7 @@ All measures live in the `_measures` table. The measure names below are the ones
 ### 📄 Page 4 — Performance & Promotion
 
 <div align="center">
-<img src="Screenshots/screenshot-4.png" alt="Page 4: Performance and Promotion" width="900">
+<img src="Screenshots/Screenshot-4.png" alt="Page 4: Performance and Promotion" width="900">
 <br><sub><i>Rating, promotion, high-performer and training KPIs with department, level and city breakdowns</i></sub>
 </div>
 
@@ -352,7 +352,7 @@ All measures live in the `_measures` table. The measure names below are the ones
 ### 📄 Page 5 — Executive Summary
 
 <div align="center">
-<img src="Screenshots/screenshot-5.png" alt="Page 5: Executive Summary" width="900">
+<img src="Screenshots/Screenshot-5.png" alt="Page 5: Executive Summary" width="900">
 <br><sub><i>Headline HR KPIs, hiring funnel, payroll treemap, attrition vs salary scatter, map and department health scorecard</i></sub>
 </div>
 
@@ -428,7 +428,7 @@ Good analysis states what it *doesn't* show. These points come from profiling th
 ## 🚀 How to Run
 
 1. 📥 Clone or download this repository.
-2. 📂 Keep the folder structure unchanged (`Data/`, `Screenshots/`).
+2. 📂 Keep the folder structure unchanged (`Assets/`, `Data/`, `Screenshots/`).
 3. 🖱️ Open `accenture_dashboard.pbix` in **Power BI Desktop**.
 4. 🔗 If prompted, update the data source path: **Home → Transform data → Data source settings → Change Source**, and point to the `Data/` folder.
 5. 🔄 Click **Refresh** to reload the data.
@@ -459,11 +459,11 @@ Good analysis states what it *doesn't* show. These points come from profiling th
  ┃  ┣ building_outline.png
  ┃  ┗ 01_total_employees.png … 14_training_completion.png   # 14 KPI icons
  ┗ 📁 Screenshots/
-    ┣ screenshot-1.png
-    ┣ screenshot-2.png
-    ┣ screenshot-3.png
-    ┣ screenshot-4.png
-    ┗ screenshot-5.png
+    ┣ Screenshot-1.png
+    ┣ Screenshot-2.png
+    ┣ Screenshot-3.png
+    ┣ Screenshot-4.png
+    ┗ Screenshot-5.png
 ```
 
 ---
